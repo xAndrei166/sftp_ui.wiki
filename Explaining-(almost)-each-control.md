@@ -63,6 +63,6 @@ changes text on hover for some reason
 ![](https://ad2017.xyz/s/SFTPUI_6fo7QL8KMD.png)
 
 ## Notification bar icon
-icon on the notification bar. used to open the app, exit, and edit the config file.
+icon on the notification bar. used to open the app, exit, and edit the [config file](https://github.com/xAndrei166/sftp_ui/wiki/The-config-file).
 
 ![](https://ad2017.xyz/s/q4vRIKSa0s.png)
